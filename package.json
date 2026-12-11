@@ -1,0 +1,19 @@
+{
+  "name": "rb-motion",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Scroll-linked scenes with native input and standalone renderers.",
+  "exports": {
+    "./scroll-scenes": "./src/scroll-scenes.js",
+    "./scroll-scenes.css": "./src/scroll-scenes.css"
+  },
+  "scripts": {
+    "test": "node --test",
+    "serve": "node scripts/serve.js",
+    "build:standalone": "node scripts/standalone.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

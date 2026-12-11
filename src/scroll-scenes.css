@@ -1,0 +1,15 @@
+.rb-scene[data-rb-motion="enabled"] {
+  /* Space that remains after the sticky viewport is the seekable range. */
+  min-block-size: calc(100svh + var(--rb-travel, 140svh));
+}
+
+.rb-scene[data-rb-motion="enabled"] .rb-stage {
+  position: sticky;
+  inset-block-start: var(--rb-top, 0px);
+  min-block-size: calc(100svh - var(--rb-top, 0px));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rb-scene[data-rb-motion="enabled"] { min-block-size: auto; }
+  .rb-scene[data-rb-motion="enabled"] .rb-stage { position: relative; min-block-size: auto; }
+}
